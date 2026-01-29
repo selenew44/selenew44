@@ -2,5 +2,4 @@
 
 <h2>👨‍💻 Data Analytics Projects:</h2>
 
-- <b>Difference in F1 Driver Performance in Braking Zones at COTA</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Difference in F1 Driver Performance in Braking Zones at COTA](https://github.com/selenew44/Difference-in-F1-Driver-Performance-in-Braking-Zones-at-COTA)
